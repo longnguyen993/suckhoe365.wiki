@@ -1,6 +1,6 @@
 <p dir="ltr" style="text-align:justify"><strong>Thoát vị đĩa đệm gây tê chân là một biến chứng của bệnh thoát vị đĩa đệm. Chúng xuất hiện đột ngột khiến cho người bệnh hoang mang và lo lắng. Vậy thì thoát vị đĩa đệm gây tê chân gây ra những biến chứng gì nguy hiểm tới cơ thể. Cùng khám phá trong bài viết sau đây nhé.</strong></p>
 
-<p dir="ltr" style="text-align:justify"><strong>&gt;&gt; Xem thêm bài viết tại:&nbsp;</strong><a href="https://www.24h.com.vn/tin-tuc-suc-khoe/thoat-vi-dia-dem-nen-an-gi-de-sung-man-tro-lai-c683a927428.html">https://www.24h.com.vn/tin-tuc-suc-khoe/thoat-vi-dia-dem-nen-an-gi-de-sung-man-tro-lai-c683a927428.html</a></p>
+> <p dir="ltr" style="text-align:justify"><strong>&gt;&gt; Xem thêm bài viết tại:&nbsp;</strong><a href="https://www.24h.com.vn/tin-tuc-suc-khoe/thoat-vi-dia-dem-nen-an-gi-de-sung-man-tro-lai-c683a927428.html">https://www.24h.com.vn/tin-tuc-suc-khoe/thoat-vi-dia-dem-nen-an-gi-de-sung-man-tro-lai-c683a927428.html</a></p>
 
 <h2 dir="ltr" style="text-align:justify"><strong>Tại sao bạn lại bị thoát vị đĩa đệm gây tê chân ?</strong></h2>
 
