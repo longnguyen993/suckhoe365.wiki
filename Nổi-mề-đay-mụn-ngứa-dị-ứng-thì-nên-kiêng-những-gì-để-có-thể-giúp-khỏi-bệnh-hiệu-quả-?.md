@@ -1,4 +1,4 @@
-<p>&gt;&gt; Đọc thêm bài viết tại: <a href="https://laodong.vn/suc-khoe/noi-me-day-di-ung-ngua-khap-nguoi-kieng-gi-co-duoc-tam-khong-659754.ldo">Nổi mề đay dị ứng ngứa khắp người kiêng gì, có tắm được không?</a></p>
+<p>&gt;&gt; Đọc thêm bài viết tại: <a href="https://laodong.vn/suc-khoe/noi-me-day-di-ung-ngua-khap-nguoi-kieng-gi-co-duoc-tam-khong-659754.ldo">Nổi mề đay dị ứng ngứa khắp người kiêng gì, có được tắm không?</a></p>
 
 <p><strong>Nổi mề đay dị ứng ngứa khắp người kiêng gì, có tắm được không là thắc mắc của hầu hết người bệnh. Xây dựng một chế độ sinh hoạt, dinh dưỡng khoa học sẽ góp phần can thiệp điều trị hiệu quả và dự phòng tái phát.&nbsp;</strong></p>
 
